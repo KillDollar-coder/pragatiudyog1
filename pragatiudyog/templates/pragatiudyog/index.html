@@ -1,0 +1,145 @@
+{% extends 'pragatiudyog/base.html' %}
+{% block title %}Home | Pragati Udyog Rubber & Polyethylene{% endblock %}
+{% block content %}
+<section class="page-hero page-hero-home">
+    <div class="container hero-grid">
+        <div class="hero-copy">
+            <span class="eyebrow">Pragati Udyog</span>
+            <h1>{{ hero_title }}</h1>
+            <p>{{ hero_description }}</p>
+            <div class="hero-actions">
+                <a class="button button-primary" href="/contact/">Request a Quote</a>
+                <a class="button button-secondary" href="/products/">View Products</a>
+            </div>
+            <div class="hero-stats">
+                {% for stat in hero_statements %}
+                <div>
+                    <strong>{{ stat.label }}</strong>
+                    <span>{{ stat.value }}</span>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="hero-card">
+                <h3>Automotive Rubber</h3>
+                <p>Seals, hoses, mounts and precision profiles made for passenger and commercial vehicles.</p>
+            </div>
+            <div class="hero-card accent-card">
+                <h3>Polyethylene Systems</h3>
+                <p>Flexible film, packaging sheets and molded household components built for durability.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section section-alt">
+    <div class="container">
+        <div class="section-heading">
+            <span>About the Plant</span>
+            <h2>Bawal, Haryana is the manufacturing base for our rubber and polyethylene product lines.</h2>
+        </div>
+        <div class="content-block">
+            <p>Pragati Udyog operates a dedicated manufacturing campus in Bawal, where we combine polymer expertise with automotive-grade manufacturing. Located on the fast-moving industrial corridor near Delhi, the plant is designed to produce high-quality rubber components and polyethylene goods for both automotive systems and everyday household use.</p>
+            <p>Every product is developed to meet the demands of modern vehicles and consumer applications. Our rubber compounds are formulated for robustness under exposure to heat, oil, vibration and outdoor weather. Our polyethylene materials are engineered for strength, clarity, flexibility and moisture resistance across packaging, bins, tubing and storage products.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="section-heading">
+            <span>Product Range</span>
+            <h2>Automotive and household manufacturing delivered from a single production campus.</h2>
+        </div>
+        <div class="cards-grid">
+            <article class="card">
+                <div class="card-icon">🚗</div>
+                <h3>Automotive Seals</h3>
+                <p>Door seals, window gaskets, hood and trunk seals, and air intakes for passenger cars and trucks.</p>
+            </article>
+            <article class="card">
+                <div class="card-icon">🔧</div>
+                <h3>Hoses & Connectors</h3>
+                <p>Brake hoses, coolant hoses, vacuum tubes and flexible connectors for powertrain and HVAC systems.</p>
+            </article>
+            <article class="card">
+                <div class="card-icon">🏠</div>
+                <h3>Household Polymer Parts</h3>
+                <p>Polyethylene packaging film, storage containers, utility sheets and consumer-level molded components.</p>
+            </article>
+            <article class="card">
+                <div class="card-icon">⚙️</div>
+                <h3>Engine Mounts & Pads</h3>
+                <p>Rubber mounting systems designed to isolate vibration and improve ride comfort for major OEMs.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="section section-alt">
+    <div class="container">
+        <div class="section-heading">
+            <span>Plant Video</span>
+            <h2>Watch our Bawal facility and production workflow.</h2>
+        </div>
+        <div class="embed-video">
+            <iframe width="100%" height="500" src="https://www.youtube.com/embed/0qisGSwZym4" title="Rubber manufacturing overview" frameborder="0" allowfullscreen></iframe>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="section-heading">
+            <span>Engineering Capabilities</span>
+            <h2>Complete materials engineering and manufacturing support for complex product requirements.</h2>
+        </div>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <h3>Compound Development</h3>
+                <p>Rubber formulas and polyethylene blends designed for thermal stability, abrasion resistance, and long-term service life.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Tooling & Molding</h3>
+                <p>Custom tooling and precision molding ensure parts are produced accurately and consistently, order after order.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Quality Verification</h3>
+                <p>Rigorous inspection, dimensional checks and material testing are built into every production cycle.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Logistics Support</h3>
+                <p>Strategic location in Bawal supports fast delivery to northern India, Gurugram, Jaipur, Chandigarh and export pathways.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section section-alt">
+    <div class="container contact-summary">
+        <div class="section-heading">
+            <span>Connect with Us</span>
+            <h2>Reach out for product development, sample requests, and manufacturing partnerships.</h2>
+        </div>
+        <div class="contact-summary-grid">
+            <div class="summary-card">
+                <h3>Email</h3>
+                <p>contact@pragatiudyog.in</p>
+            </div>
+            <div class="summary-card">
+                <h3>Phone</h3>
+                <p>+91 98765 43210</p>
+            </div>
+            <div class="summary-card">
+                <h3>Location</h3>
+                <p>Bawal Industrial Area, Haryana</p>
+            </div>
+            <div class="summary-card">
+                <h3>Request</h3>
+                <p><a href="/contact/" class="button button-secondary">Submit an Inquiry</a></p>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

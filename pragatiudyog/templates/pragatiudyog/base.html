@@ -1,0 +1,41 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Pragati Udyog | Rubber & Polyethylene Manufacturing{% endblock %}</title>
+    <meta name="description" content="Pragati Udyog is a rubber manufacturing plant in Bawal, Haryana producing automotive and household rubber and polyethylene products.">
+    <link rel="stylesheet" href="{% static 'pragatiudyog/css/style.css' %}">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="/">Pragati Udyog</a>
+            <nav class="main-nav">
+                <a href="/"{% if active_page == 'home' %} class="active"{% endif %}>Home</a>
+                <a href="/about/"{% if active_page == 'about' %} class="active"{% endif %}>About</a>
+                <a href="/products/"{% if active_page == 'products' %} class="active"{% endif %}>Products</a>
+                <a href="/location/"{% if active_page == 'location' %} class="active"{% endif %}>Location</a>
+                <a href="/contact/"{% if active_page == 'contact' %} class="active"{% endif %}>Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>© 2026 Pragati Udyog. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="/about/">About</a>
+                <a href="/products/">Products</a>
+                <a href="/location/">Location</a>
+                <a href="/contact/">Contact</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
